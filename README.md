@@ -6,8 +6,7 @@ This is an advanced Python-based Secure Chat room. The project is entirely based
 
 #### 👉 Sockets
 <b> Sockets </b> and the socket API are used to send messages across a network. They provide a form of inter-process communication (IPC). The network can be a logical, local network to the computer, or one that’s physically connected to an external network, with its own connections to other networks. The obvious example is the Internet, which you connect to via your ISP. <br><br>
-<img align="center" height=300px src=https://github.com/IamLucif3r/Chat-On/blob/main/assets/Python-Sockets-Tutorial_Watermarked.webp> <br>
-Image Credit:[Real Python](https://realpython.com/python-sockets/)
+
 
 #### 👉 TCP Socket
 In the diagram below, given the sequence of socket API calls and data flow for TCP:
